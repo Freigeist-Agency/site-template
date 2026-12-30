@@ -1,6 +1,6 @@
-# Freigeist website template
+# mzuka website template
 
-Start every Freigeist website repo from this template. It comes with a staging site and a protected prod.
+Start every mzuka website repo from this template. It comes with a staging site and a protected prod.
 
 ## Starting a new site
 
